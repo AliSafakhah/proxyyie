@@ -1,0 +1,11 @@
+{
+  "regions": ["fra1"],
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/proxy" }
+  ],
+  "functions": {
+    "api/proxy.js": {
+      "maxDuration": 30
+    }
+  }
+}
