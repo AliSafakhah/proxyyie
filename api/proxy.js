@@ -4,7 +4,7 @@ const { pipeline } = require('stream');
 
 // Ã¢â€â‚¬Ã¢â€â‚¬ Your foreign VPS details Ã¢â€â‚¬Ã¢â€â‚¬
 const VPS_HOST = process.env.VPS_HOST || '185.181.208.92';
-const VPS_PORT = parseInt(process.env.VPS_PORT || '8444', 10);
+const VPS_PORT = parseInt(process.env.VPS_PORT || '8443', 10);
 const VPS_HTTPS = (process.env.VPS_HTTPS || 'false') === 'true';
 
 const HTTP_AGENT = new http.Agent({ keepAlive: true, maxSockets: 100 });
